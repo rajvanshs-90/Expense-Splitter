@@ -1,7 +1,11 @@
 
+
+import os
 import sqlite3
 
-DB_PATH = "splitup.db"
+# The server can change where the database lives with SPLITUP_DB.
+DB_PATH = os.environ.get("SPLITUP_DB", "splitup.db")
+
 
 
 def connect():
