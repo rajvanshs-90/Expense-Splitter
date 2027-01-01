@@ -3,7 +3,7 @@
 
 SplitUp helps friends, hostel roommates, and trip groups manage shared expenses. It calculates who owes whom and provides a Settle-Up plan to simplify payments.
 
-- **Live app:** ADD_RENDER_LINK_AFTER_DEPLOYMENT
+- **Live app:** [Open SplitUp](https://splitup-ygwc.onrender.com/)
 - **Demo video:** ADD_VIDEO_LINK_AFTER_RECORDING
 
 ## Features
